@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Noticias de amuma.org convertidas para el tema AMUMA. Importar en Herramientas → Importar → WordPress. -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>AMUMA</title>
+<link>https://amuma.org</link>
+<description>Asociación de Cáncer de Mama y Ginecológico de Castilla-La Mancha</description>
+<language>es-ES</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://amuma.org</wp:base_site_url>
+<wp:base_blog_url>https://amuma.org</wp:base_blog_url>
+<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[amuma]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[AMUMA]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+<wp:category><wp:term_id>3</wp:term_id><wp:category_nicename>noticias</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Noticias]]></wp:cat_name></wp:category>
+<wp:category><wp:term_id>13</wp:term_id><wp:category_nicename>actividades</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Actividades]]></wp:cat_name></wp:category>
+<item>
+<title>Feliz Año 2023</title>
+<link>https://amuma.org/feliz-ano-2023</link>
+<pubDate>Sat, 31 Dec 2022 18:21:20 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1549</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Desde AMUMA estamos muy felices por todo lo que hemos conseguido y vivido durante este 2022.<br>Gracias por acompañarnos y apoyar nuestra causa.<br>El nuevo año está a punto de comenzar. 365 días repletos de nuevas oportunidades para seguir creciendo y alcanzar nuevos retos y objetivos.<br>Os deseamos un Feliz 2023 cargado de salud.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1549</wp:post_id>
+<wp:post_date>2022-12-31 18:21:20</wp:post_date>
+<wp:post_date_gmt>2022-12-31 18:21:20</wp:post_date_gmt>
+<wp:post_modified>2022-12-31 18:21:20</wp:post_modified>
+<wp:post_modified_gmt>2022-12-31 18:21:20</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>feliz-ano-2023</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1550]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Concierto «De Película»</title>
+<link>https://amuma.org/concierto-de-pelicula</link>
+<pubDate>Sat, 31 Dec 2022 18:09:15 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1539</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1540,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/12/320749161_472689118343801_7256212881340463459_n.jpg" alt="" class="wp-image-1540"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Os invitamos a asistir al concierto «De Película», organizado por la Asociación Cultural Amigos de Javier Segovia, a beneficio de AMUMA, que tendrá lugar el 22 de febrero de 2023, a las 20:30 horas, en el Teatro Quijano (Ciudad Real).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El precio de las entradas es de 10 euros en el patio de butacas (numeradas) y 7 euros en anfiteatro (no numeradas). También disponible la opción de «Fila Cero» para todas aquellas personas que quieran colaborar, pero no puedan asistir al concierto.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Los puntos en los que podéis adquirir las entradas, a partir del martes 27 de diciembre, son:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>– Sede de AMUMA (Ronda de Calatrava, 18)<br>– Modas París (Calle Postas, 11)<br>– Electrónica Turrillo (Calle Palma, 1)<br>– Academia Ágora (Calle Lentejuela, 1)<br>Las entradas de movilidad reducida están ya disponibles en nuestra sede.<br>Queremos dar las gracias a la Asociación Cultural Amigos de Javier Segovia por pensar en AMUMA como destinataria de la recaudación de este concierto solidario. Gracias al Ayuntamiento de Ciudad Real, a Francisco Javier Vargas, creador del cartel anunciador del concierto y a los puntos de venta de las entradas.<br>No os lo perdáis.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1539</wp:post_id>
+<wp:post_date>2022-12-31 18:09:15</wp:post_date>
+<wp:post_date_gmt>2022-12-31 18:09:15</wp:post_date_gmt>
+<wp:post_modified>2022-12-31 18:09:15</wp:post_modified>
+<wp:post_modified_gmt>2022-12-31 18:09:15</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>concierto-de-pelicula</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1540]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Chocolatada para soci@s</title>
+<link>https://amuma.org/chocolatada-para-socis</link>
+<pubDate>Fri, 02 Dec 2022 10:19:15 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1522</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1523,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-2.jpeg" alt="" class="wp-image-1523"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Chocolatada para soci@s</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>16 de Diciembre a las 11 horas</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sede de AMUMA (Ronda de Calatrava, 18 Local)</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1522</wp:post_id>
+<wp:post_date>2022-12-02 10:19:15</wp:post_date>
+<wp:post_date_gmt>2022-12-02 10:19:15</wp:post_date_gmt>
+<wp:post_modified>2022-12-02 10:19:15</wp:post_modified>
+<wp:post_modified_gmt>2022-12-02 10:19:15</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>chocolatada-para-socis</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1523]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Charla/Taller: Vida en pareja en cáncer de mama y ginecológico</title>
+<link>https://amuma.org/charla-taller-vida-en-pareja-en-cancer-de-mama-y-ginecologico</link>
+<pubDate>Fri, 02 Dec 2022 10:15:38 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1516</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1517,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-1.jpeg" alt="" class="wp-image-1517"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Charla/Taller: Vida en pareja en cáncer de mama y ginecológico<br> Míercoles 14 de Diciembre de 12:30 a 14:00 horas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sede de AMUMA (Ronda de Calatrava, 18 Local)</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1516</wp:post_id>
+<wp:post_date>2022-12-02 10:15:38</wp:post_date>
+<wp:post_date_gmt>2022-12-02 10:15:38</wp:post_date_gmt>
+<wp:post_modified>2022-12-02 10:15:38</wp:post_modified>
+<wp:post_modified_gmt>2022-12-02 10:15:38</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>charla-taller-vida-en-pareja-en-cancer-de-mama-y-ginecologico</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1517]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller: Alimentación y Cáncer</title>
+<link>https://amuma.org/taller-alimentacion-y-cancer</link>
+<pubDate>Fri, 02 Dec 2022 09:12:58 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1509</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1510,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29.jpeg" alt="" class="wp-image-1510"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Taller: Alimentación y Cáncer</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Lunes 12 de Diciembre de 17:00 a 18:00 horas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sede de AMUMA (Ronda de Calatrava, 18 Local)</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1509</wp:post_id>
+<wp:post_date>2022-12-02 09:12:58</wp:post_date>
+<wp:post_date_gmt>2022-12-02 09:12:58</wp:post_date_gmt>
+<wp:post_modified>2022-12-02 09:12:58</wp:post_modified>
+<wp:post_modified_gmt>2022-12-02 09:12:58</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-alimentacion-y-cancer</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1510]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Visita a nuestro Mercadillo Solidario</title>
+<link>https://amuma.org/visita-de-la-delegada-de-la-consejeria-de-igualdad-a-nuestro-mercadillo-solidario</link>
+<pubDate>Fri, 02 Dec 2022 08:41:10 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1500</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Esta mañana han visitado nuestro Mercadillo Solidario, la delegada de la Consejería de Igualdad, Manoli Nieto; la primera teniente de alcalde del Ayuntamiento de Ciudad Real, Pilar Zamora; y la concejala de igualdad, Ana Belén Chacón. Muchísimas gracias a las tres por visitarnos y colaborar con nuestro Mercadillo.<br> Recordamos que nuestro Mercadillo, ubicado en la calle Postas, 6, de Ciudad Real, continuará abierto hasta el próximo domingo, en horario de 10 a 14 horas y de 17 a 20 horas. El domingo solo por la mañana.<br> Muchísimas gracias a todas las personas, tiendas y empresas que estáis colaborando con AMUMA a la detección temprana del cáncer de mama.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":1502,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/12/317967439_1221836752010535_3774681271632839383_n.jpg" alt="" class="wp-image-1502"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1500</wp:post_id>
+<wp:post_date>2022-12-02 08:41:10</wp:post_date>
+<wp:post_date_gmt>2022-12-02 08:41:10</wp:post_date_gmt>
+<wp:post_modified>2022-12-02 08:41:10</wp:post_modified>
+<wp:post_modified_gmt>2022-12-02 08:41:10</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>visita-de-la-delegada-de-la-consejeria-de-igualdad-a-nuestro-mercadillo-solidario</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1501]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller de Autoexploración en Manzanares</title>
+<link>https://amuma.org/taller-de-autoexploracion-en-manzanares-2022</link>
+<pubDate>Sat, 26 Nov 2022 08:17:16 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1493</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Hoy compartimos una foto del taller de autoexploración mamaria que impartimos la semana pasada en Manzanares.<br> Queremos dar las gracias a la Concejalía de Políticas de Igualdad del Excmo. Ayuntamiento de Manzanares y al Centro de la Mujer de esta localidad, por acoger esta charla/taller que se encuadra dentro de las actividades que realizamos para la prevención y la detección precoz del cáncer de mama. Muchas gracias a las concejalas que nos acompañaron y asistieron al taller, a los medios de comunicación y a todas las personas que acudisteis a pesar de la tarde lluviosa que invitaba a no moverse de casa.<br> Es muy importante educar y concienciar a la población, por eso nosotras impartimos estos talleres durante todo el año. En cuanto tengamos más fechas cerradas, anunciaremos los siguientes talleres de autoexploraciónica como a través de redes sociales, para ayudarnos a concienciar sobre la importancia de la detección temprana del cáncer de mama.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":1496,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/316266632_1216896175837926_3758073451156638821_n.jpg" alt="" class="wp-image-1496"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1493</wp:post_id>
+<wp:post_date>2022-11-26 08:17:16</wp:post_date>
+<wp:post_date_gmt>2022-11-26 08:17:16</wp:post_date_gmt>
+<wp:post_modified>2022-11-26 08:17:16</wp:post_modified>
+<wp:post_modified_gmt>2022-11-26 08:17:16</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-de-autoexploracion-en-manzanares-2022</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1494]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Farmacias Colaboradoras Campaña Puntos Rosas Informativos</title>
+<link>https://amuma.org/farmacias-colaboradoras-campana-puntos-rosas-informativos</link>
+<pubDate>Wed, 09 Nov 2022 07:17:20 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1481</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Estas son algunas de las fotos de las farmacias que han colaborado con nosotras en la campaña de puntos rosas informativos que se ha llevado a cabo durante todo el mes de octubre en farmacias de Ciudad Real, Almagro y Daimiel.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Desde AMUMA queremos dar las gracias a todas las farmacias que han colaborado con nosotras. Mil gracias por vuestra implicación, tanto física como a través de redes sociales, para ayudarnos a concienciar sobre la importancia de la detección temprana del cáncer de mama.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":1484,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/313871947_1204988093695401_4257110034918000153_n.jpg" alt="" class="wp-image-1484"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1485,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314027801_1204988077028736_6022688041674938912_n.jpg" alt="" class="wp-image-1485"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1486,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314066706_1204988087028735_5622598890193006663_n.jpg" alt="" class="wp-image-1486"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1487,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314166138_1204988067028737_3456203077511989584_n.jpg" alt="" class="wp-image-1487"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1488,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314359242_1204988057028738_3296401196769955734_n.jpg" alt="" class="wp-image-1488"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1489,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314365471_1204988037028740_7085375221058761900_n.jpg" alt="" class="wp-image-1489"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1481</wp:post_id>
+<wp:post_date>2022-11-09 07:17:20</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:17:20</wp:post_date_gmt>
+<wp:post_modified>2022-11-09 07:17:20</wp:post_modified>
+<wp:post_modified_gmt>2022-11-09 07:17:20</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>farmacias-colaboradoras-campana-puntos-rosas-informativos</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1482]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Mercadillo Solidario</title>
+<link>https://amuma.org/mercadillo-solidario-ciudad-real</link>
+<pubDate>Wed, 09 Nov 2022 07:12:59 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1474</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1454,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/Mercadillo-Solidario.jpeg" alt="" class="wp-image-1454"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Mercadillo Solidario del 28 de Noviembre al 4 de Diciembre.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Horario: De 10:00 a 14:00 horas y de 17:00 a 20:00 horas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>C/ Postas 6 de Ciudad Real</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1474</wp:post_id>
+<wp:post_date>2022-11-09 07:12:59</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:12:59</wp:post_date_gmt>
+<wp:post_modified>2022-11-09 07:12:59</wp:post_modified>
+<wp:post_modified_gmt>2022-11-09 07:12:59</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>mercadillo-solidario-ciudad-real</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1454]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller de Autoexploración Mamaria</title>
+<link>https://amuma.org/taller-de-autoexploracion-mamaria-manzanares</link>
+<pubDate>Wed, 09 Nov 2022 07:12:06 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1470</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1457,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/314945773_1204961343698076_18572930578712628_n.jpg" alt="" class="wp-image-1457"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>El mes de octubre ha terminado, pero nosotras continuamos con nuestras actividades habituales, porque el cáncer de mama no descansa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Estos son los próximos talleres de autoexploración mamaria que impartiremos:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Martes 15 de Noviembre, para AMUSAR, la Asociación de Mujeres de San Roque, de Daimiel.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Miércoles 16 de Noviembre: Centro de la Mujer de Manzanares, con la colaboración de la Concejalía de Políticas de Igualdad del Ayuntamiento de Manzanares. Más información en el cartel que aparece en esta publicación</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Os esperamos.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1470</wp:post_id>
+<wp:post_date>2022-11-09 07:12:06</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:12:06</wp:post_date_gmt>
+<wp:post_modified>2022-11-09 07:12:06</wp:post_modified>
+<wp:post_modified_gmt>2022-11-09 07:12:06</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-de-autoexploracion-mamaria-manzanares</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1457]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Vida En Pareja en Cáncer de Mama y Ginecológico</title>
+<link>https://amuma.org/taller-vida-en-pareja-2022</link>
+<pubDate>Wed, 09 Nov 2022 07:10:04 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1463</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":1451,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/Vida-en-Pareja.jpeg" alt="" class="wp-image-1451"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Os invitamos a asistir a la charla/taller «Vida en pareja en cáncer de mama y ginecológico», que tendrá lugar el próximo viernes a las 12 horas en nuestra sede (Ronda de Calatrava, 18. Ciudad Real).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Es imprescindible confirmar la asistencia en los teléfonos de la asociación: 926216579 / 636901377.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Animaos!​</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1463</wp:post_id>
+<wp:post_date>2022-11-09 07:10:04</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:10:04</wp:post_date_gmt>
+<wp:post_modified>2022-11-09 07:10:04</wp:post_modified>
+<wp:post_modified_gmt>2022-11-09 07:10:04</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-vida-en-pareja-2022</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1451]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Donación Jabones Artesanales por parte de la Asociación Cultural Dulcineas y Damas Manchegas de Ciudad Real</title>
+<link>https://amuma.org/donacion-jabones-artesanales</link>
+<pubDate>Thu, 03 Nov 2022 08:54:39 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1443</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>La Asociación Cultural Dulcineas Y Damas Manchegas de Ciudad Real nos ha donado los jabones artesanales que han elaborado.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Los jabones se pondrán a la venta en nuestro Mercadillo Solidario que se llevará a cabo del 28 de Noviembre al 4 de Diciembre. El dinero recaudado se destinará a los servicios y actividades que ofrecemos para ayudar a las personas afectadas de cáncer de mama y ginecológico.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Muchísimas gracias a las Dulcineas por colaborar con nosotras!.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":1445,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/11/313322068_1197125301148347_1540921970761680976_n.jpg" alt="" class="wp-image-1445"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1443</wp:post_id>
+<wp:post_date>2022-11-03 08:54:39</wp:post_date>
+<wp:post_date_gmt>2022-11-03 08:54:39</wp:post_date_gmt>
+<wp:post_modified>2022-11-03 08:54:39</wp:post_modified>
+<wp:post_modified_gmt>2022-11-03 08:54:39</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>donacion-jabones-artesanales</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1444]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Árboles de la Vida en la Plaza Mayor de Almagro</title>
+<link>https://amuma.org/arboles-de-la-vida-en-la-plaza-mayor-de-almagro</link>
+<pubDate>Tue, 25 Oct 2022 21:50:38 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1434</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El pasado sábado estuvimos en la Plaza Mayor de Almagro, donde llevamos los árboles de la vida con todas las flores donadas dentro del proyecto «Flores por la Vida». Se instalaron también dos mesas informativas-petitorias en esta localidad.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Queremos dar las gracias al Ayuntamiento de Almagro por permitirnos colocar los árboles en la Plaza Mayor. Gracias a nuestras socias y voluntari@s que colaboraron en el transporte y montaje de los árboles, colocación de las flores, que estuvieron en las mesas, etc.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Muchas gracias a la Farmacia Carlos Olmedo, siempre dispuestos a colaborar con AMUMA. Este año han sido punto de recogida de flores en Almagro y además han colocado un punto rosa informativo. Mil gracias!!!</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Gracias también a la Tiendas Nieves que donó el 10% de las ventas realizadas eses mismo día y 2 euros por cada bufanda o foulard vendido.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Y, por supuesto, a los almagreños y almagreñas por su generosidad.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":1437,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/10/313077598_1195334037994140_6485495140020250953_n.jpg" alt="" class="wp-image-1437"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":1438,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/wp-content/uploads/2022/10/312808954_1195334024660808_6941811516026832511_n.jpg" alt="" class="wp-image-1438"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1434</wp:post_id>
+<wp:post_date>2022-10-25 21:50:38</wp:post_date>
+<wp:post_date_gmt>2022-10-25 21:50:38</wp:post_date_gmt>
+<wp:post_modified>2022-10-25 21:50:38</wp:post_modified>
+<wp:post_modified_gmt>2022-10-25 21:50:38</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>arboles-de-la-vida-en-la-plaza-mayor-de-almagro</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1435]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Recogida de Dinero del Concierto Solidario «Sones de Esperanza»</title>
+<link>https://amuma.org/recogida-de-dinero-del-concierto-solidario-sones-de-esperanza</link>
+<pubDate>Mon, 24 Oct 2022 21:49:05 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1402</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Hemos recibido 1.452 euros del Concierto Solidario «Sones de Esperanza», que tuvo lugar en marzo en el Paraninfo de la Universidad de Castilla-La Mancha, organizado por la Hermandad Nuestra Señora de la Esperanza de Ciudad Real, con motivo del XXV aniversario de su Cuadrilla de Costaleros.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Muchísimas gracias!!! Con este dinero estáis ayudando a muchas afectad@s de cáncer de mama y/o ginecológico.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1402</wp:post_id>
+<wp:post_date>2022-10-24 21:49:05</wp:post_date>
+<wp:post_date_gmt>2022-10-24 21:49:05</wp:post_date_gmt>
+<wp:post_modified>2022-10-24 21:49:05</wp:post_modified>
+<wp:post_modified_gmt>2022-10-24 21:49:05</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>recogida-de-dinero-del-concierto-solidario-sones-de-esperanza</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1403]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Árbol de la Vida en Almagro</title>
+<link>https://amuma.org/arbol-de-la-vida-en-almagro</link>
+<pubDate>Mon, 24 Oct 2022 16:54:14 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=1406</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Mañana estaremos en la Plaza Mayor de Almagro donde llevaremos los árboles de la vida con todas las flores donadas dentro del proyecto «Flores por la Vida».<br>También se instalarán mesas informativas-petitorias en esta localidad.<br>La Tienda Nieves en Almagro colaborará donando el 10% de la venta que se haga ese día y 2 euros por cada bufanda o foulard que venda. Gracias por colaborar con AMUMA.<br>Muchísimas gracias!!! Con este dinero estáis ayudando a muchas afectad@s de cáncer de mama y/o ginecológico.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1406</wp:post_id>
+<wp:post_date>2022-10-24 16:54:14</wp:post_date>
+<wp:post_date_gmt>2022-10-24 16:54:14</wp:post_date_gmt>
+<wp:post_modified>2022-10-24 16:54:14</wp:post_modified>
+<wp:post_modified_gmt>2022-10-24 16:54:14</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>arbol-de-la-vida-en-almagro</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[1407]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>322191584_870225527435772_8108643204673800886_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/322191584_870225527435772_8108643204673800886_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/322191584_870225527435772_8108643204673800886_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1550</wp:post_id>
+<wp:post_date>2022-12-31 18:20:08</wp:post_date>
+<wp:post_date_gmt>2022-12-31 18:20:08</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>322191584_870225527435772_8108643204673800886_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1549</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/322191584_870225527435772_8108643204673800886_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>320749161_472689118343801_7256212881340463459_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/320749161_472689118343801_7256212881340463459_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/320749161_472689118343801_7256212881340463459_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1540</wp:post_id>
+<wp:post_date>2022-12-31 18:06:22</wp:post_date>
+<wp:post_date_gmt>2022-12-31 18:06:22</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>320749161_472689118343801_7256212881340463459_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1539</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/320749161_472689118343801_7256212881340463459_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>WhatsApp Image 2022-11-30 at 13.17.29 (2)</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-2.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-2.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1523</wp:post_id>
+<wp:post_date>2022-12-02 10:18:42</wp:post_date>
+<wp:post_date_gmt>2022-12-02 10:18:42</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>whatsapp-image-2022-11-30-at-13-17-29-2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1522</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-2.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>WhatsApp Image 2022-11-30 at 13.17.29 (1)</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-1.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-1.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1517</wp:post_id>
+<wp:post_date>2022-12-02 10:14:47</wp:post_date>
+<wp:post_date_gmt>2022-12-02 10:14:47</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>whatsapp-image-2022-11-30-at-13-17-29-1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1516</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29-1.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>WhatsApp Image 2022-11-30 at 13.17.29</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1510</wp:post_id>
+<wp:post_date>2022-12-02 09:04:56</wp:post_date>
+<wp:post_date_gmt>2022-12-02 09:04:56</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>whatsapp-image-2022-11-30-at-13-17-29</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1509</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-13.17.29.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>317086176_1221841195343424_1555706971034051216_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/317086176_1221841195343424_1555706971034051216_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/317086176_1221841195343424_1555706971034051216_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1501</wp:post_id>
+<wp:post_date>2022-12-02 08:39:31</wp:post_date>
+<wp:post_date_gmt>2022-12-02 08:39:31</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>317086176_1221841195343424_1555706971034051216_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1500</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/317086176_1221841195343424_1555706971034051216_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>317967439_1221836752010535_3774681271632839383_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/12/317967439_1221836752010535_3774681271632839383_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/12/317967439_1221836752010535_3774681271632839383_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1502</wp:post_id>
+<wp:post_date>2022-12-02 08:39:48</wp:post_date>
+<wp:post_date_gmt>2022-12-02 08:39:48</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>317967439_1221836752010535_3774681271632839383_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1500</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/12/317967439_1221836752010535_3774681271632839383_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>316087498_1216896162504594_3494978643574204670_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/316087498_1216896162504594_3494978643574204670_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/316087498_1216896162504594_3494978643574204670_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1494</wp:post_id>
+<wp:post_date>2022-11-26 08:16:27</wp:post_date>
+<wp:post_date_gmt>2022-11-26 08:16:27</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>316087498_1216896162504594_3494978643574204670_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1493</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/316087498_1216896162504594_3494978643574204670_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>316266632_1216896175837926_3758073451156638821_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/316266632_1216896175837926_3758073451156638821_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/316266632_1216896175837926_3758073451156638821_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1496</wp:post_id>
+<wp:post_date>2022-11-26 08:16:43</wp:post_date>
+<wp:post_date_gmt>2022-11-26 08:16:43</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>316266632_1216896175837926_3758073451156638821_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1493</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/316266632_1216896175837926_3758073451156638821_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314485617_1204988040362073_3636203131322158661_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314485617_1204988040362073_3636203131322158661_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314485617_1204988040362073_3636203131322158661_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1482</wp:post_id>
+<wp:post_date>2022-11-09 07:16:37</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:37</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314485617_1204988040362073_3636203131322158661_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314485617_1204988040362073_3636203131322158661_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>313871947_1204988093695401_4257110034918000153_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/313871947_1204988093695401_4257110034918000153_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/313871947_1204988093695401_4257110034918000153_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1484</wp:post_id>
+<wp:post_date>2022-11-09 07:16:50</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:50</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>313871947_1204988093695401_4257110034918000153_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/313871947_1204988093695401_4257110034918000153_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314027801_1204988077028736_6022688041674938912_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314027801_1204988077028736_6022688041674938912_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314027801_1204988077028736_6022688041674938912_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1485</wp:post_id>
+<wp:post_date>2022-11-09 07:16:51</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:51</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314027801_1204988077028736_6022688041674938912_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314027801_1204988077028736_6022688041674938912_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314066706_1204988087028735_5622598890193006663_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314066706_1204988087028735_5622598890193006663_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314066706_1204988087028735_5622598890193006663_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1486</wp:post_id>
+<wp:post_date>2022-11-09 07:16:52</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:52</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314066706_1204988087028735_5622598890193006663_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314066706_1204988087028735_5622598890193006663_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314166138_1204988067028737_3456203077511989584_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314166138_1204988067028737_3456203077511989584_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314166138_1204988067028737_3456203077511989584_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1487</wp:post_id>
+<wp:post_date>2022-11-09 07:16:52</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:52</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314166138_1204988067028737_3456203077511989584_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314166138_1204988067028737_3456203077511989584_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314359242_1204988057028738_3296401196769955734_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314359242_1204988057028738_3296401196769955734_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314359242_1204988057028738_3296401196769955734_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1488</wp:post_id>
+<wp:post_date>2022-11-09 07:16:53</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314359242_1204988057028738_3296401196769955734_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314359242_1204988057028738_3296401196769955734_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314365471_1204988037028740_7085375221058761900_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314365471_1204988037028740_7085375221058761900_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314365471_1204988037028740_7085375221058761900_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1489</wp:post_id>
+<wp:post_date>2022-11-09 07:16:54</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:16:54</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314365471_1204988037028740_7085375221058761900_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1481</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314365471_1204988037028740_7085375221058761900_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Mercadillo Solidario</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/Mercadillo-Solidario.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/Mercadillo-Solidario.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1454</wp:post_id>
+<wp:post_date>2022-11-09 07:01:25</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:01:25</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>mercadillo-solidario</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1474</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/Mercadillo-Solidario.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>314945773_1204961343698076_18572930578712628_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/314945773_1204961343698076_18572930578712628_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/314945773_1204961343698076_18572930578712628_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1457</wp:post_id>
+<wp:post_date>2022-11-09 07:04:02</wp:post_date>
+<wp:post_date_gmt>2022-11-09 07:04:02</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>314945773_1204961343698076_18572930578712628_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1470</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/314945773_1204961343698076_18572930578712628_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Vida en Pareja</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/Vida-en-Pareja.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/Vida-en-Pareja.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1451</wp:post_id>
+<wp:post_date>2022-11-09 06:58:37</wp:post_date>
+<wp:post_date_gmt>2022-11-09 06:58:37</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>vida-en-pareja</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1463</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/Vida-en-Pareja.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>313025532_1197125381148339_5801493250982934489_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/313025532_1197125381148339_5801493250982934489_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/313025532_1197125381148339_5801493250982934489_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1444</wp:post_id>
+<wp:post_date>2022-11-03 08:53:46</wp:post_date>
+<wp:post_date_gmt>2022-11-03 08:53:46</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>313025532_1197125381148339_5801493250982934489_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1443</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/313025532_1197125381148339_5801493250982934489_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>313322068_1197125301148347_1540921970761680976_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/11/313322068_1197125301148347_1540921970761680976_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/11/313322068_1197125301148347_1540921970761680976_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1445</wp:post_id>
+<wp:post_date>2022-11-03 08:53:58</wp:post_date>
+<wp:post_date_gmt>2022-11-03 08:53:58</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>313322068_1197125301148347_1540921970761680976_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1443</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/11/313322068_1197125301148347_1540921970761680976_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>313027294_1195334034660807_4854037092271281391_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/10/313027294_1195334034660807_4854037092271281391_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/10/313027294_1195334034660807_4854037092271281391_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1435</wp:post_id>
+<wp:post_date>2022-10-25 21:46:27</wp:post_date>
+<wp:post_date_gmt>2022-10-25 21:46:27</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>313027294_1195334034660807_4854037092271281391_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1434</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/10/313027294_1195334034660807_4854037092271281391_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>313077598_1195334037994140_6485495140020250953_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/10/313077598_1195334037994140_6485495140020250953_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/10/313077598_1195334037994140_6485495140020250953_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1437</wp:post_id>
+<wp:post_date>2022-10-25 21:49:16</wp:post_date>
+<wp:post_date_gmt>2022-10-25 21:49:16</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>313077598_1195334037994140_6485495140020250953_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1434</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/10/313077598_1195334037994140_6485495140020250953_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>312808954_1195334024660808_6941811516026832511_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/10/312808954_1195334024660808_6941811516026832511_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/10/312808954_1195334024660808_6941811516026832511_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1438</wp:post_id>
+<wp:post_date>2022-10-25 21:49:18</wp:post_date>
+<wp:post_date_gmt>2022-10-25 21:49:18</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>312808954_1195334024660808_6941811516026832511_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1434</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/10/312808954_1195334024660808_6941811516026832511_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>312545312_1192492408278303_2212286214787033513_n</title>
+<link>https://amuma.org/wp-content/uploads/2022/10/312545312_1192492408278303_2212286214787033513_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/10/312545312_1192492408278303_2212286214787033513_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1403</wp:post_id>
+<wp:post_date>2022-10-24 21:47:51</wp:post_date>
+<wp:post_date_gmt>2022-10-24 21:47:51</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>312545312_1192492408278303_2212286214787033513_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1402</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/10/312545312_1192492408278303_2212286214787033513_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>23102022</title>
+<link>https://amuma.org/wp-content/uploads/2022/10/23102022.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/wp-content/uploads/2022/10/23102022.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1407</wp:post_id>
+<wp:post_date>2022-10-24 21:53:27</wp:post_date>
+<wp:post_date_gmt>2022-10-24 21:53:27</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>23102022</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>1406</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/wp-content/uploads/2022/10/23102022.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

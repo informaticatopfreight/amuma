@@ -1,0 +1,105 @@
+INSTALAR LA NUEVA WEB DE AMUMA EN nuevaweb.amuma.org (IONOS)
+=============================================================
+
+Contenido de este paquete
+-------------------------
+  1-TEMA/amuma.zip                  El tema de la web. NO lo descomprimas: se sube tal cual.
+  2-NOTICIAS/...parte-01 a 09.xml   Las 133 noticias de amuma.org, en 9 partes pequeñas.
+  EXTRA/...TODAS-en-un-archivo.xml  Las mismas noticias en un solo archivo (solo si el servidor
+                                    aguanta importaciones largas; si no, usa las partes).
+
+No hace falta copiar amuma.org: el tema crea las páginas y trae las fotos de las páginas,
+y las fotos de las noticias se descargan solas desde amuma.org durante la importación.
+Por eso amuma.org tiene que seguir funcionando mientras importas las noticias.
+
+
+PASO 1 · Preparar el subdominio en IONOS
+----------------------------------------
+1. Dominios y SSL → nuevaweb.amuma.org → "Ajustar destino" → Webspace → una carpeta VACÍA
+   (por ejemplo /nuevaweb). Nunca la carpeta de amuma.org.
+2. En el mismo subdominio, activa el certificado SSL (puede tardar un rato).
+3. Instala WordPress en el subdominio (instalador de WordPress de IONOS).
+   Si ya tenías un WordPress de pruebas con cosas importadas a medias, lo más limpio es
+   borrarlo y crear uno nuevo.
+4. Entra en https://nuevaweb.amuma.org/wp-admin con el usuario que hayas creado.
+
+
+PASO 2 · Ajustes básicos de WordPress
+-------------------------------------
+1. Si avisa de una actualización de WordPress, actualiza ahora (Escritorio → Actualizaciones).
+2. Ajustes → Generales:
+     - Idioma del sitio: Español
+     - Zona horaria: Madrid
+   → Guardar cambios.
+3. Ajustes → Lectura:
+     - Marca "Disuadir a los motores de búsqueda de indexar este sitio"
+       (mientras sea la web de pruebas)
+   → Guardar cambios.
+
+
+PASO 3 · Instalar el tema
+-------------------------
+1. Apariencia → Temas → "Añadir nuevo tema" → "Subir tema".
+2. Elige 1-TEMA/amuma.zip → "Instalar ahora" → "Activar".
+   (Si ya tenías el tema subido, WordPress te ofrecerá "Reemplazar el actual por el subido": acéptalo.)
+
+Al activarse, el tema hace solo:
+  - Crea las páginas: Inicio (portada), Actualidad, Asociación, Servicios, Hazte socio/a,
+    Actividades, Contacto, Aviso legal, Política de privacidad y Política de cookies.
+  - Deja la portada y la página de noticias configuradas (Ajustes → Lectura).
+  - Pone direcciones del tipo nuevaweb.amuma.org/asociacion/.
+  - Borra "Hola mundo" y la página de ejemplo de WordPress.
+
+Comprueba que ya se ve la web en https://nuevaweb.amuma.org (todavía sin noticias).
+
+
+PASO 4 · Importar las noticias con sus fotos
+--------------------------------------------
+Se importan las 9 partes, UNA A UNA y EN ORDEN (01, 02, ... 09).
+
+La primera vez:
+1. Herramientas → Importar → busca "WordPress" (al final de la lista) → "Instalar ahora".
+2. Cuando termine, en el mismo sitio pulsa "Ejecutar el importador".
+
+Para cada parte (01 a 09):
+1. Herramientas → Importar → WordPress → "Ejecutar el importador".
+2. "Elegir archivo" → 2-NOTICIAS/amuma-noticias-parte-01.xml → "Subir archivo e importar".
+3. En la siguiente pantalla:
+     - Asignar autores: en "o asignar las entradas a un usuario existente", elige TU usuario.
+     - MARCA "Descargar e importar archivos adjuntos"   ← imprescindible (son las fotos)
+     - Deja marcada "Cambiar todas las URLs importadas ... a este sitio".
+4. "Enviar" y espera SIN cerrar la pestaña.
+5. Tiene que terminar con el mensaje:  "Todo hecho. ¡Diviértete!"
+     - Si lo pone → pasa a la siguiente parte.
+     - Si NO lo pone (la página se corta o da error) → repite ESA MISMA parte.
+       No se duplica nada: lo que ya está lo salta ("ya existe") y sigue con lo que falta.
+
+Es normal ver líneas como "Medios ... ya existe": son fotos que ya estaban (por ejemplo,
+porque varias noticias comparten foto o porque repetiste una parte).
+
+
+PASO 5 · Comprobar
+------------------
+  - Entradas → Todas: tienen que salir 133.
+  - Portada: carrusel "Noticias" con las últimas noticias.
+  - Actualidad: listado de noticias con botón "Ver más".
+  - Abre 2 o 3 noticias antiguas (2023 o antes) y comprueba que tienen sus fotos.
+  - Actividades: debe verse el vídeo de "Tejiendo por la vida".
+  - Contacto: mapa de Google y botón "Cómo llegar".
+
+
+PASO 6 · Ajustes finales (recomendado)
+--------------------------------------
+1. Formularios (contacto y alta de socia): llegan a info@amuma.org. Para que no acaben en
+   spam, instala el plugin "WP Mail SMTP" y configúralo con la cuenta de correo de AMUMA.
+2. Apariencia → Personalizar → AMUMA: textos de la portada, teléfonos, horario y redes.
+3. Páginas → Aviso legal y Política de privacidad: todavía dicen "Calle Calatrava 3, 13001".
+   Hay que cambiarlo por la sede actual: Ronda de Calatrava 18, local, 13003 Ciudad Real.
+4. Para publicar una noticia nueva: Entradas → Añadir nueva → título, texto y un bloque
+   "Galería" con las fotos → Publicar. No hace falta elegir categoría.
+
+
+Cuando la web nueva pase a ser amuma.org
+----------------------------------------
+Se hace aparte (hay que cambiar las direcciones de nuevaweb.amuma.org a amuma.org).
+Pregúntalo antes de hacerlo.
