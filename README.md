@@ -75,20 +75,18 @@ Las páginas **Asociación, Servicios, Hazte socio, Actividades y Contacto** tie
 - El **horario** (lunes a viernes, de 9 a 13 h) sale del cartel de *Tejiendo por la vida*. Hay que confirmarlo.
 - La página **Actividades** antigua tenía eventos de 2022-2023. El diseño nuevo muestra las actividades fijas, el proyecto *Tejiendo por la vida* (con su vídeo) y las últimas noticias, que se actualizan solas.
 
-## 3. Publicar una noticia o actividad (lo que harán cada mes)
+## 3. Publicar una noticia (lo que harán cada mes)
 
-1. **Entradas → Añadir nueva**.
-2. Escribe el **título** y el texto.
-3. Para las fotos, añade un bloque **Galería** (botón `+` → Galería) y selecciona todas las fotos de una vez. El tema las monta en mosaico y se abren a pantalla completa al pulsarlas, con flechas y deslizando el dedo en el móvil.
-4. A la derecha:
-   - **Categoría**: no hace falta elegirla. En la web todo sale junto en **Actualidad**.
-   - **Imagen destacada**: la foto de portada. Es opcional: si no la ponen, el tema usa la primera foto de la noticia.
-   - **Extracto** (opcional): frase corta que sale bajo el título.
-5. **Publicar**.
+**La forma fácil: Entradas → ★ Nueva noticia (fácil)**. También está en el Escritorio y en "+ Añadir" de la barra superior.
 
-No hay que tocar nada más: la noticia aparece en el carrusel de la portada, en *Actualidad* (con botón "Ver más") y en "También te puede interesar".
+1. **Título** y **fecha** (déjala como está para publicarla hoy; si pones una fecha futura, se publica sola ese día).
+2. **Texto**: se puede pegar desde Word o Facebook, porque se limpia solo. Negrita, cursiva, enlaces y listas.
+3. **+ Añadir fotos**: se eligen o se arrastran varias a la vez. Arrastrando las miniaturas se cambia el orden. **La primera es la portada** y las demás salen en una galería que se abre a pantalla completa.
+4. **Publicar noticia** o **Guardar como borrador**.
 
-**Consejo**: subid las fotos a un tamaño razonable (unos 2000 px de lado como máximo). WordPress crea solo los tamaños más pequeños.
+Para retocar una noticia ya publicada se usa el editor normal (Entradas → Editar). En él, cada entrada nueva empieza ya con un bloque de texto y otro de galería.
+
+No hace falta elegir categoría: en la web todo sale en **Actualidad**.
 
 ## 4. Qué incluye
 
