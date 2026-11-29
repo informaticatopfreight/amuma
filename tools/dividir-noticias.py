@@ -29,7 +29,7 @@ for k in range(0, len(posts), per):
         if m:
             ids.add(m.group(1))
         # PDFs y vídeos enlazados: se buscan por URL
-        for u in re.findall(r'https://amuma\.org/wp-content/uploads/[^"\'\s<>)\]]+', p):
+        for u in re.findall(r'https?://[^"\'\s<>)\]]+/wp-content/uploads/[^"\'\s<>)\]]+', p):
             for aid, a in atts.items():
                 if '<wp:attachment_url>%s</wp:attachment_url>' % u in a:
                     ids.add(aid)

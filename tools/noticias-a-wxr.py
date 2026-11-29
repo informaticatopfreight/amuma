@@ -364,9 +364,11 @@ for mid, parent in used_media.items():
 <wp:is_sticky>0</wp:is_sticky>
 <wp:attachment_url>%s</wp:attachment_url>
 <wp:postmeta><wp:meta_key>%s</wp:meta_key><wp:meta_value>%s</wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>%s</wp:meta_key><wp:meta_value>%s</wp:meta_value></wp:postmeta>
 </item>''' % (escape(html.unescape(m['title']['rendered'])), escape(m['source_url']), cdata('amuma'), escape(m['source_url']),
                   cdata(''), cdata(''), mid, d, d, escape(m['slug']), parent, escape(m['source_url']),
-                  cdata('_wp_attachment_image_alt'), cdata(m.get('alt_text') or '')))
+                  cdata('_wp_attachment_image_alt'), cdata(m.get('alt_text') or ''),
+                  cdata('_wp_attached_file'), cdata(m['source_url'].split('/wp-content/uploads/', 1)[1])))
 
 xml = '''<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Noticias de amuma.org convertidas para el tema AMUMA. Importar en Herramientas → Importar → WordPress. -->
