@@ -897,16 +897,20 @@ a.contact__card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20
 .site-footer__word {
 	font-family: var(--serif);
 	font-weight: 600;
-	font-size: 25vw;
+	font-size: 17vw; /* reserva para navegadores antiguos */
+	font-size: 25cqw; /* se ajusta al ancho del contenido: la palabra siempre cabe entera */
 	line-height: 0.75;
 	letter-spacing: -0.04em;
 	text-align: center;
 	color: transparent;
 	-webkit-text-stroke: 1px rgba(255, 141, 189, 0.35);
-	margin: 0 calc(-1 * var(--gutter));
+	margin: 0;
 	user-select: none;
 	white-space: nowrap;
+	overflow: hidden;
+	padding-top: 0.04em;
 }
+.site-footer > .container { container-type: inline-size; }
 .site-footer__bottom {
 	display: flex;
 	flex-wrap: wrap;
