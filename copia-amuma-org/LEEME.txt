@@ -1,0 +1,10 @@
+COPIA DE SEGURIDAD DEL CONTENIDO DE amuma.org (descargado el 17-18 de noviembre de 2026)
+
+fotos-y-archivos/   Fotos de las 133 noticias y de las páginas, vídeos, PDF y ficha de socio,
+                    con la misma estructura de carpetas que wp-content/uploads (AAAA/MM/archivo).
+textos/posts1.json, posts2.json   Las 133 noticias (título, fecha, texto, categorías).
+textos/pages.json                 Las páginas (Asociación, Servicios, legales...).
+textos/media.json                 Listado de los 525 archivos que había en la biblioteca de medios.
+
+No es una copia completa de WordPress (no incluye usuarios, ajustes ni el diseño Divi),
+pero contiene todo el contenido público de noticias, páginas y fotos.
