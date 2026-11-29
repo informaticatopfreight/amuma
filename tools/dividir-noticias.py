@@ -15,6 +15,12 @@ for i in items:
         aid = re.search(r'<wp:post_id>(\d+)</wp:post_id>', i).group(1)
         atts[aid] = i
 
+url_to_att = {}
+for aid, a in atts.items():
+    m = re.search(r'<wp:attachment_url>([^<]+)</wp:attachment_url>', a)
+    if m:
+        url_to_att[m.group(1)] = aid
+
 os.makedirs(outdir, exist_ok=True)
 for old in os.listdir(outdir):
     os.remove(os.path.join(outdir, old))
@@ -28,11 +34,11 @@ for k in range(0, len(posts), per):
         m = re.search(r'_thumbnail_id\]\]></wp:meta_key><wp:meta_value><!\[CDATA\[(\d+)', p)
         if m:
             ids.add(m.group(1))
-        # PDFs y vídeos enlazados: se buscan por URL
-        for u in re.findall(r'https?://[^"\'\s<>)\]]+/wp-content/uploads/[^"\'\s<>)\]]+', p):
-            for aid, a in atts.items():
-                if '<wp:attachment_url>%s</wp:attachment_url>' % u in a:
-                    ids.add(aid)
+        # PDFs y vídeos enlazados: cualquier URL del contenido que sea la de un adjunto
+        for u in set(re.findall(r'https?://[^"\'\s<>)\]]+', p)):
+            aid = url_to_att.get(u)
+            if aid:
+                ids.add(aid)
         for i in sorted(ids, key=int):
             if i in atts and i not in need:
                 need.append(i)

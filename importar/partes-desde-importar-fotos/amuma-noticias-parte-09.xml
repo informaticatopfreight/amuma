@@ -1,0 +1,1963 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Noticias de amuma.org convertidas para el tema AMUMA. Importar en Herramientas → Importar → WordPress. -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>AMUMA</title>
+<link>https://amuma.org</link>
+<description>Asociación de Cáncer de Mama y Ginecológico de Castilla-La Mancha</description>
+<language>es-ES</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://amuma.org</wp:base_site_url>
+<wp:base_blog_url>https://amuma.org</wp:base_blog_url>
+<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[amuma]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[AMUMA]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+<wp:category><wp:term_id>3</wp:term_id><wp:category_nicename>noticias</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Noticias]]></wp:cat_name></wp:category>
+<wp:category><wp:term_id>13</wp:term_id><wp:category_nicename>actividades</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Actividades]]></wp:cat_name></wp:category>
+<item>
+<title>TALLER DE MANDALAS</title>
+<link>https://amuma.org/taller-de-mandalas-2</link>
+<pubDate>Sun, 25 Apr 2021 11:10:01 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=845</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":766,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpg" alt="" class="wp-image-766"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":767,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpeg" alt="" class="wp-image-767"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>845</wp:post_id>
+<wp:post_date>2021-04-25 11:10:01</wp:post_date>
+<wp:post_date_gmt>2021-04-25 11:10:01</wp:post_date_gmt>
+<wp:post_modified>2021-04-25 11:10:01</wp:post_modified>
+<wp:post_modified_gmt>2021-04-25 11:10:01</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-de-mandalas-2</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[766]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>TALLER SOBRE LINFEDEMA</title>
+<link>https://amuma.org/taller-sobre-linfedema</link>
+<pubDate>Sun, 25 Apr 2021 11:04:36 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=838</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":774,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/04/TAllerLindefema.jpg" alt="" class="wp-image-774"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":771,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/04/Taller-Linfedema.jpg" alt="" class="wp-image-771"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>838</wp:post_id>
+<wp:post_date>2021-04-25 11:04:36</wp:post_date>
+<wp:post_date_gmt>2021-04-25 11:04:36</wp:post_date_gmt>
+<wp:post_modified>2021-04-25 11:04:36</wp:post_modified>
+<wp:post_modified_gmt>2021-04-25 11:04:36</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-sobre-linfedema</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[774]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>VI CARRERA ROSAVIRTUAL</title>
+<link>https://amuma.org/vi-carrera-rosavirtual</link>
+<pubDate>Sun, 25 Apr 2021 10:59:48 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=832</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":477,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CartelCarreraRosa2020.jpg" alt="" class="wp-image-477"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":460,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa1.jpg" alt="" class="wp-image-460"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":461,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa2.jpg" alt="" class="wp-image-461"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":462,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa3.jpg" alt="" class="wp-image-462"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":463,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa4.jpg" alt="" class="wp-image-463"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":464,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa5.jpg" alt="" class="wp-image-464"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":465,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa6.jpg" alt="" class="wp-image-465"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":466,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa7.jpg" alt="" class="wp-image-466"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":467,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa8.jpg" alt="" class="wp-image-467"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":468,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa9.jpg" alt="" class="wp-image-468"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":469,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa10.jpg" alt="" class="wp-image-469"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":470,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa11.jpg" alt="" class="wp-image-470"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":471,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa12.jpg" alt="" class="wp-image-471"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":472,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa13.jpg" alt="" class="wp-image-472"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":473,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa14.jpg" alt="" class="wp-image-473"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":474,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa16.jpg" alt="" class="wp-image-474"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":475,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa17.jpg" alt="" class="wp-image-475"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":476,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CarreraRosa18.jpg" alt="" class="wp-image-476"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">DONDE NOS ENCONTRAMOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ronda de Calatrava 18 Local, esquina con C/ Felipe II<br> 13003 CIUDAD REAL</h4>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">TELEFONOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>926 21 65 79<br> 636 90 13 77 </strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">EMAIL</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>info@amuma.org </strong></h2>
+<!-- /wp:heading -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>832</wp:post_id>
+<wp:post_date>2021-04-25 10:59:48</wp:post_date>
+<wp:post_date_gmt>2021-04-25 10:59:48</wp:post_date_gmt>
+<wp:post_modified>2021-04-25 10:59:48</wp:post_modified>
+<wp:post_modified_gmt>2021-04-25 10:59:48</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>vi-carrera-rosavirtual</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[477]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Cuestación de Ciudad Real, de Villlanueva de los Infantes, de Miguelturra y de Daimiel</title>
+<link>https://amuma.org/cuestacion-de-ciudad-real-de-villlanueva-de-los-infantes-de-miguelturra-y-de-daimiel</link>
+<pubDate>Sun, 25 Apr 2021 10:53:26 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=821</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":596,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/Cuestaciones-1.jpg" alt="" class="wp-image-596"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Cuestación de Ciudad Real, de Villlanueva de los Infantes, de Miguelturra y de Daimiel</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":598,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CuestaciónMiguelturra.jpg" alt="" class="wp-image-598"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":597,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CuestaciónInfantes.jpg" alt="" class="wp-image-597"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":595,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CuestaciónDaimiel.jpg" alt="" class="wp-image-595"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":594,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CuestaciónCR.jpg" alt="" class="wp-image-594"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":592,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/CuestaciónCR_MesaDiputación.jpg" alt="" class="wp-image-592"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">DONDE NOS ENCONTRAMOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ronda de Calatrava 18 Local, esquina con C/ Felipe II<br> 13003 CIUDAD REAL</h4>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">TELEFONOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>926 21 65 79<br> 636 90 13 77 </strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">EMAIL</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>info@amuma.org </strong></h2>
+<!-- /wp:heading -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>821</wp:post_id>
+<wp:post_date>2021-04-25 10:53:26</wp:post_date>
+<wp:post_date_gmt>2021-04-25 10:53:26</wp:post_date_gmt>
+<wp:post_modified>2021-04-25 10:53:26</wp:post_modified>
+<wp:post_modified_gmt>2021-04-25 10:53:26</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestacion-de-ciudad-real-de-villlanueva-de-los-infantes-de-miguelturra-y-de-daimiel</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[596]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Tarde Rosa Amuma</title>
+<link>https://amuma.org/tarde-rosa-amuma</link>
+<pubDate>Sun, 25 Apr 2021 09:25:02 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=802</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":601,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/121690727_726545921539623_8654300896301161353_n.jpg" alt="" class="wp-image-601"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Con motivo del <strong>Día Mundial contra el Cáncer de Mama</strong>, se organizó en la Plaza Mayor de Ciudad Real una actividad de visibilidad y de encuentro entre socios, que denominamos <strong>“Tarde Rosa”</strong>. En primer lugar, se elaboró una alfombra de sal gracias a la colaboración de la <strong>Hermandad Nuestra Señora de la Esperanza de Ciudad Real</strong>. En segundo lugar, disfrutamos del cuento <strong>“Felicidad”</strong> a cargo de la compañía de teatro <strong>Los Bichos de Luz.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“Tras esto, la presidenta de <strong>AMUMA</strong>, Sonia Marchán, dio lectura de un manifiesto, en el que destacó la importancia de las asociaciones de pacientes y reclamó que se recuperase la normalidad en la atención a los pacientes oncológicos a pesar de la pandemia”<strong>.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Y para finalizar la tarde, realizamos un recorrido por los edificios más emblemáticos de <strong>Ciudad Real</strong> que se iluminaron de rosa. Aparte de nuestras socias, estuvimos acompañadas de Pilar Zamora (alcaldesa de C.R.), Ana Belén Chacón (concejala de consumo, atención al ciudadano e igualdad del Ayuntamiento de C.R.), Francisco José García (Delegado Provincial de la Consejería de Sanidad en C.R.) y Teresa Ortega (diputada provincial).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":605,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/Alfombra2.jpg" alt="" class="wp-image-605"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":604,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/Alfombra3.jpg" alt="" class="wp-image-604"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":686,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/LecturaManifiestoTardeRosa.jpg" alt="" class="wp-image-686"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":602,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/BichosdeLuz2.jpg" alt="" class="wp-image-602"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":603,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/BichosdeLuz1.jpg" alt="" class="wp-image-603"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":687,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios1.jpg" alt="" class="wp-image-687"/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"id":688,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios2.jpg" alt="" class="wp-image-688"/></figure>
+<!-- /wp:image -->
+</figure>
+<!-- /wp:gallery -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">DONDE NOS ENCONTRAMOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ronda de Calatrava 18 Local, esquina con C/ Felipe II<br> 13003 CIUDAD REAL</h4>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">TELEFONOS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>926 21 65 79<br> 636 90 13 77 </strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">EMAIL</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>info@amuma.org </strong></h2>
+<!-- /wp:heading -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>802</wp:post_id>
+<wp:post_date>2021-04-25 09:25:02</wp:post_date>
+<wp:post_date_gmt>2021-04-25 09:25:02</wp:post_date_gmt>
+<wp:post_modified>2021-04-25 09:25:02</wp:post_modified>
+<wp:post_modified_gmt>2021-04-25 09:25:02</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>tarde-rosa-amuma</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="actividades"><![CDATA[Actividades]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[601]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>AMUMA el calendario solidario</title>
+<link>https://amuma.org/amuma-el-calendario-solidario</link>
+<pubDate>Wed, 17 Feb 2021 12:56:51 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=333</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Gema de la Peluquería Oro Puro Belleza y Bronceado, ha entregado a la Junta Directiva de AMUMA el calendario solidario que ha realizado y cuyos beneficios de venta irán destinados a nuestra Asociación. El precio de venta es de 5€, y podeís comprarlos en nuestra sede de AMUMA.<br> Muchísimas gracias por pensar en AMUMA para esta bonita iniciativa.<br> <a href="https://www.facebook.com/hashtag/amumaoficial?__eep__=6&amp;__tn__=*NK*F">#amumaoficial</a> <a href="https://www.facebook.com/hashtag/masinvestigacionparamasvida?__eep__=6&amp;__tn__=*NK*F">#masinvestigacionparamasvida</a> <a href="https://www.facebook.com/hashtag/oropurobellezaybronceado?__eep__=6&amp;__tn__=*NK*F">#oropurobellezaybronceado</a> <a href="https://www.facebook.com/hashtag/gemmagp?__eep__=6&amp;__tn__=*NK*F">#gemmagp</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ver menos</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":381,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/02/141604712_793836344810580_7002144232868478707_o-1.jpg" alt="" class="wp-image-381"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>333</wp:post_id>
+<wp:post_date>2021-02-17 12:56:51</wp:post_date>
+<wp:post_date_gmt>2021-02-17 12:56:51</wp:post_date_gmt>
+<wp:post_modified>2021-02-17 12:56:51</wp:post_modified>
+<wp:post_modified_gmt>2021-02-17 12:56:51</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>amuma-el-calendario-solidario</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+
+</item>
+<item>
+<title>Día Mundial contra el Cáncer</title>
+<link>https://amuma.org/dia-mundial-contra-el-cancer</link>
+<pubDate>Thu, 04 Feb 2021 12:37:16 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=318</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Hoy, 4 de febrero, Día Mundial contra el Cáncer, nos sumamos de nuevo al llamamiento para que se respeten las normas de nuestras autoridades sanitarias, pero como representantes de un colectivo de personas afectadas de cáncer de mama y/o ginecológico, reivindicamos lo siguiente:<br>1️⃣ Es fundamental destinar los recursos necesarios (humanos, tecnológicos y diagnósticos), para evitar retrasos en los nuevos diagnósticos de cáncer, lo que podría conllevar pérdidas de oportunidades de curación en los pacientes.<br>2️⃣ Es necesario que se retome la asistencia a los pacientes oncológicos ya diagnosticados, adaptándola a las circunstancias y con los circuitos asistenciales que sean precisos para garantizar la calidad asistencial.<br>3️⃣ Insistimos en nuestra preocupación ante el aumento del número de mujeres diagnosticadas de cáncer de mama antes de cumplir los 40 años.<br>4️⃣ Es prioritario apoyar la investigación y destinar la financiación necesaria para ello. La pandemia nos ha enseñado que si se destinan recursos para ello, se pueden conseguir avances en tiempo récord.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>➕ INVESTIGACIÓN = ➕ VIDA</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El cáncer NO descansa en tiempos de pandemia‼</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":389,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/02/146800547_801209587406589_5205403317155403967_n.jpg" alt="" class="wp-image-389"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>318</wp:post_id>
+<wp:post_date>2021-02-04 12:37:16</wp:post_date>
+<wp:post_date_gmt>2021-02-04 12:37:16</wp:post_date_gmt>
+<wp:post_modified>2021-02-04 12:37:16</wp:post_modified>
+<wp:post_modified_gmt>2021-02-04 12:37:16</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>dia-mundial-contra-el-cancer</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[389]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller de Mandalas</title>
+<link>https://amuma.org/taller-de-mandalas</link>
+<pubDate>Mon, 01 Feb 2021 12:51:37 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=326</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Para el Lunes Rosa del mes de febrero hemos organizado un Taller de Mandalas, otro de los temas más votados en la encuesta que os pasamos el año pasado.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Los mandalas son ideales para:<br>– Aprender a tranquilizarse y relajarse<br>– Descubrir tu propia creatividad<br>– Desarrollar la paciencia<br>– Aprender a seguir tu intuición<br>– Expresarse con distintas técnicas artísticas<br>– Estimular el pensamiento creativo<br>– Desarrollar la atención y concentración</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Está previsto realizar el taller de forma presencial, teniendo en cuenta las precauciones sanitarias recomendadas. Pero avisamos que podría haber cambios de última hora como consecuencia de la pandemia (tener que realizarlo online o tener que aplazarlo).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>IMPORTANTE‼<br>▶️ Aforo máximo 5 personas.<br>▶️ Cada persona debe traer sus propias pinturas (rotuladores, ceras, lápices de colores, etc.). No se permite compartir material.<br>▶️ Es imprescindible reservar cita.<br>▶️ La asistencia se realizará por riguroso orden de inscripción.<br>▶️ Si quedasen muchas personas en lista de espera, se valorará la posibilidad de repetir el taller.<br>▶️ Es obligatorio acudir con mascarilla y la desinfección frecuente de manos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Animaos!!! 💋</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ver menos</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":398,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/02/145352055_799626370898244_1289816809003258027_o.jpg" alt="" class="wp-image-398"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>326</wp:post_id>
+<wp:post_date>2021-02-01 12:51:37</wp:post_date>
+<wp:post_date_gmt>2021-02-01 12:51:37</wp:post_date_gmt>
+<wp:post_modified>2021-02-01 12:51:37</wp:post_modified>
+<wp:post_modified_gmt>2021-02-01 12:51:37</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-de-mandalas</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[398]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Colaboración Grupo Garrampa</title>
+<link>https://amuma.org/colaboracion-grupo-garrampa</link>
+<pubDate>Sun, 31 Jan 2021 07:53:11 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=56</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Las mascarillas que se entregarán con la inscripción a la carrera son de un tejido de Microfibra 86 de protección impermeable sometido a las pruebas pertinentes y con referencia CE-11343, sometidas a pruebas según norma UNE-EN14686.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Para el diseño y compra hemos contado con la colaboración del Grupo Garrampa <a href="https://www.bananaprint.es/">https://www.bananaprint.es/ 😷🤩</a></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>56</wp:post_id>
+<wp:post_date>2021-01-31 07:53:11</wp:post_date>
+<wp:post_date_gmt>2021-01-31 07:53:11</wp:post_date_gmt>
+<wp:post_modified>2021-01-31 07:53:11</wp:post_modified>
+<wp:post_modified_gmt>2021-01-31 07:53:11</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>colaboracion-grupo-garrampa</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[57]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>AMUMA abre su tradicional mercadillo solidario en Ciudad Real</title>
+<link>https://amuma.org/amuma-abre-su-tradicional-mercadillo-solidario-en-ciudad-real</link>
+<pubDate>Mon, 07 Dec 2020 13:07:03 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=339</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">Sonia Marchán, presidenta de AMUMA, invitaba a todos a pasarse por el mercadillo situado en el número 5 de la calle Calatrava /Elena Rosa</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La Asociación de Cáncer de Mama y Ginecológico de Castilla–La Mancha ha abierto este lunes su tradicional mercadillo solidario, que suma ya 21 ediciones seguidas, en Ciudad Real, concretamente en un local bajo situado en el número 5 de la calle Calatrava, en el que se venden una gran gama de productos a precios muy bajos. El dinero recaudado se destinará a esta asociación de la que forman parte ya más de 300 mujeres</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AMUMA ha abierto al público este lunes su tradicional mercadillo solidario en Ciudad Real, concretamente en un local bajo situado en el número 5 de la calle Calatrava, en el que se vende una gran gama de productos a precios muy bajos. El dinero recaudado se destinará a continuar ofreciendo prestaciones y servicios a las mujeres que sufren cáncer de mama.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://www.youtube.com/watch?v=PG4a_156zvg","type":"video","providerNameSlug":"youtube"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=PG4a_156zvg
+</div></figure>
+<!-- /wp:embed -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>339</wp:post_id>
+<wp:post_date>2020-12-07 13:07:03</wp:post_date>
+<wp:post_date_gmt>2020-12-07 13:07:03</wp:post_date_gmt>
+<wp:post_modified>2020-12-07 13:07:03</wp:post_modified>
+<wp:post_modified_gmt>2020-12-07 13:07:03</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>amuma-abre-su-tradicional-mercadillo-solidario-en-ciudad-real</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[388]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Concurso Selfie #amumaselfierosa</title>
+<link>https://amuma.org/concurso-selfie-amumaselfierosa</link>
+<pubDate>Wed, 18 Sep 2019 07:23:20 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=38</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading"><a href="http://amuma.org/1628-2/">Concurso Selfie #amumaselfierosa</a></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>BASES CONCURSO: SELFIE #AMUMASELFIEROSA</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>OBJETO DEL CONCURSO</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>La Organización de este concurso es de <strong>AMUMA</strong> “Asociación de Cáncer de Mama y Ginecológico de Castilla la Mancha”. Con domicilio en Calle Calatrava Nº 3 1º C.-, que convoca el Concurso Selfie denominado bajo el hasthag #AmumaSelfieRosa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>La finalidad de este concurso es visibilizar y concienciar a través de las redes sociales, Facebook, Twitter e Instagram del compromiso que tenemos toda la sociedad en la lucha contra el Cáncer de Mama.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>CARÁCTER DEL CONCURSO</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Tendrá carácter gratuito y se desarrollará a través de las condiciones estipuladas en las presentes bases.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Podrán participar en este concurso todas aquellas personas, mayores de 18 años.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Podrán participar en el concurso las personas relacionadas laboralmente con AMUMA, pero estarán exentas de premio.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>TEMÁTICA DEL CONCURSO</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Habrá diferentes opciones para realizarse el Selfie.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1º.- Selfie <strong>Rosa</strong>: Se realizarán Selfie dónde la persona puede incorporar algún detalle en Rosa (objeto, pintura de cara, prenda, utensilio, etc.), o bien alguna temática dónde se incorpore la visibilización del cáncer de mama, y el compromiso de la lucha contra esta enfermedad, todo ello con el objetivo máximo de visibilización, y concienciación para la prevención precoz y detección de este tipo de tumor.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>2º.- Selfie <strong>Edificio Rosa: </strong>Esta opción será realizar el Selfie con el fondo de un edificio iluminado en Rosa, estos edificios están diseminados por toda España, y en C. Real, estarán iluminados la Excma. Diputación, Excmo. Ayuntamiento de C. Real, Fuente de la Plaza del Excmo. Ayuntamiento, Edificio de la Junta de Comunidades de Castilla La Mancha (en Calle Paloma Nº 9), y el Museo del Convento de la Merced.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>3º.- Selfie <strong>Rosa/Edificio</strong>: Unificando las dos categorías anteriores.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Se valorará la creatividad, originalidad y Calidad de la fotografía, pudiendo una misma persona presentarse a diferentes categorías pero optando a un solo premio.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>MODO DE PARTICIPACIÓN</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Será a través de las Redes Sociales, Facebook e Instagram</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>La fotografía participante podrá tomarse con cualquier dispositivo; cámara, teléfono, tableta, etc…</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>La inscripción implica que el participante tenga una cuenta en estas redes sociales mencionadas anteriormente.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Para que la fotografía entre en concurso, es condición imprescindible que sea etiquetada con el hasthag<strong> #AMUMASELFIEROSA </strong> en su descripción, además de compartirla en las redes sociales citadas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El perfil del participante y la publicación de la fotografía deberán ser públicos, ya que de no ser así, la organización no podrá visualizarlos y no entrarán en concurso. De la misma forma, que el participante deberá seguir en redes sociales al organizador del Concurso. AMUMA.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>CALENDARIO</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>El concurso dará comienzo el próximo 1 de septiembre de 2019 y finalizará el 20 de octubre de 2019 a las 23:59 h. Las imágenes publicadas a partir de esa fecha no se contabilizarán dentro del concurso.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El 22 de Octubre AMUMA, publicará en redes sociales los tres premiados y se les comunicará los pasos a seguir para recoger los premios.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>PREMIO</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Se hará entrega de tres premios, optando a los mismos desde cualquier categoría bien Selfie Rosa, o Selfie Edificio Rosa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Se valoraran parámetros del Selfie en relación a s</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>.- Originalidad</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>.- Creatividad</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>.- Calidad (calidad de imagen)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>.- Composición (optando en una categoría y/o las dos de manera simultánea)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El veredicto emitido por el jurado que estará formado por la Junta Directiva de AMUMA, será inapelable.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Los premios se catalogarán:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1º.- 100 Euros (Metálico)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>2º.- 60 Euros (Metálico)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>3º.- 20 Euros (Metálico)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>La Entrega se hará efectiva en la sede de AMUMA, tras concertarlo con los premiados.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>DERECHOS DE IMAGEN</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Los concursantes ceden, en los términos legales necesarios, los derechos de imagen de sus fotografías a la organización, para que pueda hacer uso dicho material para promoción en cualquier canal o medio de comunicación y para realizar una exposición tras finalizar el concurso, en su caso, con las imágenes presentadas para tal fin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>AMUMA </strong>, se reserva el derecho de denunciar o pedir la eliminación de la fotografía, si alguna imagen vulnera derechos personales, resulta ofensiva o discriminatoria, o por cualquier otro motivo que la organización estime oportuno.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>PROTECCIÓN DE DATOS</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Los participantes aceptan, mediante su participación en el presente concurso, que los contenidos y comentarios que vayan a ser publicados, en las redes sociales puedan ser compartidos en los medios que los organizadores estimen oportuno. La participación en un concurso de esta naturaleza supone la aceptación de las normas de las redes sociales en las que se difunde.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>No será necesario, proporcionar datos algunos, salvo en el caso de ser premiado que la organización se pondrá en contacto con la persona en cuestión, para que le proporcione sus datos personales para hacerle entrega del premio.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>ACEPTACIÓN DE LAS BASES.</strong></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Por el hecho de participar en el concurso, los/as participantes y ganadores/as aceptan las condiciones de la misma según se describen en estas bases. Cualquier duda que pueda surgir de la interpretación de las presentes bases será resuelta por la organización. Vía presencial, telefónica o bien mediante correo electrónico.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>CUALQUIER ACLARACIÓN O DUDA LLAMARNOS AL 926 21 65 79 ( en horario de 9:00 H a 14:00 H) ó POR EMAIL: info@amuma.org</strong></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>38</wp:post_id>
+<wp:post_date>2019-09-18 07:23:20</wp:post_date>
+<wp:post_date_gmt>2019-09-18 07:23:20</wp:post_date_gmt>
+<wp:post_modified>2019-09-18 07:23:20</wp:post_modified>
+<wp:post_modified_gmt>2019-09-18 07:23:20</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>concurso-selfie-amumaselfierosa</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[39]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>V CARRERA ROSA «Contra el Cáncer de Mama»</title>
+<link>https://amuma.org/v-carrera-rosa-contra-el-cancer-de-mama</link>
+<pubDate>Wed, 04 Sep 2019 07:34:28 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=45</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Puedes realizar tu inscripción en nuestras oficinas de la C/ Calatrava 3, 1º C ó bien de manera online en: <a href="http://www.carrerarosaamuma.org/?fbclid=IwAR0GNI2-Gg6mdSRWGXUg9Xs-7G6tM3uV0qacLsIX8Q06EkOexE_hXK0UjrQ">www.carrerarosaamuma.org.</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>El precio en ambos casos es de <strong>5 €</strong> !!!<br> A los 2.500 primeros inscritos se les hará entrega de una camiseta técnica para correr.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":46,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://amuma.org/importar-fotos/2021/01/cartel-V-CARRERA-571x700-1.jpg" alt="" class="wp-image-46"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>45</wp:post_id>
+<wp:post_date>2019-09-04 07:34:28</wp:post_date>
+<wp:post_date_gmt>2019-09-04 07:34:28</wp:post_date_gmt>
+<wp:post_modified>2019-09-04 07:34:28</wp:post_modified>
+<wp:post_modified_gmt>2019-09-04 07:34:28</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>v-carrera-rosa-contra-el-cancer-de-mama</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[46]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Mercadillo de Amuma</title>
+<link>https://amuma.org/mercadillo-de-amuma</link>
+<pubDate>Mon, 13 May 2019 07:30:41 +0000</pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/?p=41</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Recordad que este año es en nuestra sede! CALLE CALATRAVA, 3 de CIUDAD REAL! A PARTIR DE MAÑANA OS ESPERAMOS EN NUESTRO MERCADILLO SOLIDARIO!!!</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>41</wp:post_id>
+<wp:post_date>2019-05-13 07:30:41</wp:post_date>
+<wp:post_date_gmt>2019-05-13 07:30:41</wp:post_date_gmt>
+<wp:post_modified>2019-05-13 07:30:41</wp:post_modified>
+<wp:post_modified_gmt>2019-05-13 07:30:41</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>mercadillo-de-amuma</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[43]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller Mandala</title>
+<link>https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>766</wp:post_id>
+<wp:post_date>2021-04-22 21:09:25</wp:post_date>
+<wp:post_date_gmt>2021-04-22 21:09:25</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-mandala</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>845</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/04/Taller-Mandala.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller Mandala</title>
+<link>https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpeg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpeg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>767</wp:post_id>
+<wp:post_date>2021-04-22 21:09:44</wp:post_date>
+<wp:post_date_gmt>2021-04-22 21:09:44</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-mandala-2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>845</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/04/Taller-Mandala.jpeg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/04/Taller-Mandala.jpeg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Taller Linfedema</title>
+<link>https://amuma.org/importar-fotos/2021/04/Taller-Linfedema.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/04/Taller-Linfedema.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>771</wp:post_id>
+<wp:post_date>2021-04-22 21:12:07</wp:post_date>
+<wp:post_date_gmt>2021-04-22 21:12:07</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>taller-linfedema</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>838</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/04/Taller-Linfedema.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/04/Taller-Linfedema.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>TAllerLindefema</title>
+<link>https://amuma.org/importar-fotos/2021/04/TAllerLindefema.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/04/TAllerLindefema.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>774</wp:post_id>
+<wp:post_date>2021-04-22 21:16:03</wp:post_date>
+<wp:post_date_gmt>2021-04-22 21:16:03</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>tallerlindefema</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>838</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/04/TAllerLindefema.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/04/TAllerLindefema.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa1</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>460</wp:post_id>
+<wp:post_date>2021-03-02 18:24:55</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:24:55</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa2</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa2.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa2.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>461</wp:post_id>
+<wp:post_date>2021-03-02 18:24:57</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:24:57</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa2.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa2.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa3</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa3.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa3.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>462</wp:post_id>
+<wp:post_date>2021-03-02 18:24:58</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:24:58</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa3</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa3.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa3.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa4</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa4.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa4.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>463</wp:post_id>
+<wp:post_date>2021-03-02 18:24:59</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:24:59</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa4</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa4.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa4.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa5</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa5.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa5.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>464</wp:post_id>
+<wp:post_date>2021-03-02 18:25:02</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:02</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa5</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa5.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa5.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa6</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa6.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa6.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>465</wp:post_id>
+<wp:post_date>2021-03-02 18:25:05</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:05</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa6</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa6.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa6.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa7</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa7.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa7.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>466</wp:post_id>
+<wp:post_date>2021-03-02 18:25:07</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:07</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa7</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa7.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa7.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa8</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa8.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa8.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>467</wp:post_id>
+<wp:post_date>2021-03-02 18:25:11</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:11</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa8</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa8.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa8.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa9</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa9.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa9.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>468</wp:post_id>
+<wp:post_date>2021-03-02 18:25:12</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:12</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa9</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa9.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa9.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa10</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa10.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa10.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>469</wp:post_id>
+<wp:post_date>2021-03-02 18:25:14</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:14</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa10</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa10.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa10.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa11</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa11.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa11.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>470</wp:post_id>
+<wp:post_date>2021-03-02 18:25:16</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:16</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa11</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa11.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa11.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa12</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa12.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa12.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>471</wp:post_id>
+<wp:post_date>2021-03-02 18:25:19</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:19</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa12</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa12.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa12.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa13</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa13.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa13.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>472</wp:post_id>
+<wp:post_date>2021-03-02 18:25:20</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:20</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa13</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa13.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa13.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa14</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa14.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa14.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>473</wp:post_id>
+<wp:post_date>2021-03-02 18:25:21</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:21</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa14</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa14.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa14.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa16</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa16.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa16.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>474</wp:post_id>
+<wp:post_date>2021-03-02 18:25:22</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:22</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa16</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa16.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa16.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa17</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa17.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa17.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>475</wp:post_id>
+<wp:post_date>2021-03-02 18:25:24</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:24</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa17</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa17.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa17.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CarreraRosa18</title>
+<link>https://amuma.org/importar-fotos/2021/03/CarreraRosa18.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CarreraRosa18.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>476</wp:post_id>
+<wp:post_date>2021-03-02 18:25:27</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:27</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>carrerarosa18</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CarreraRosa18.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CarreraRosa18.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CartelCarreraRosa2020</title>
+<link>https://amuma.org/importar-fotos/2021/03/CartelCarreraRosa2020.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CartelCarreraRosa2020.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>477</wp:post_id>
+<wp:post_date>2021-03-02 18:25:29</wp:post_date>
+<wp:post_date_gmt>2021-03-02 18:25:29</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cartelcarrerarosa2020</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>832</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CartelCarreraRosa2020.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CartelCarreraRosa2020.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CuestaciónCR_MesaDiputación</title>
+<link>https://amuma.org/importar-fotos/2021/03/CuestaciónCR_MesaDiputación.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CuestaciónCR_MesaDiputación.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>592</wp:post_id>
+<wp:post_date>2021-03-04 09:28:13</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:13</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestacioncr_mesadiputacion</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CuestaciónCR_MesaDiputación.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CuestaciónCR_MesaDiputación.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CuestaciónCR</title>
+<link>https://amuma.org/importar-fotos/2021/03/CuestaciónCR.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CuestaciónCR.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>594</wp:post_id>
+<wp:post_date>2021-03-04 09:28:16</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:16</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestacioncr</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CuestaciónCR.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CuestaciónCR.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CuestaciónDaimiel</title>
+<link>https://amuma.org/importar-fotos/2021/03/CuestaciónDaimiel.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CuestaciónDaimiel.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>595</wp:post_id>
+<wp:post_date>2021-03-04 09:28:18</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:18</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestaciondaimiel</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CuestaciónDaimiel.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CuestaciónDaimiel.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Cuestaciones (1)</title>
+<link>https://amuma.org/importar-fotos/2021/03/Cuestaciones-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/Cuestaciones-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>596</wp:post_id>
+<wp:post_date>2021-03-04 09:28:20</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:20</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestaciones-1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/Cuestaciones-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/Cuestaciones-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CuestaciónInfantes</title>
+<link>https://amuma.org/importar-fotos/2021/03/CuestaciónInfantes.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CuestaciónInfantes.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>597</wp:post_id>
+<wp:post_date>2021-03-04 09:28:21</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:21</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestacioninfantes</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CuestaciónInfantes.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CuestaciónInfantes.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CuestaciónMiguelturra</title>
+<link>https://amuma.org/importar-fotos/2021/03/CuestaciónMiguelturra.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/CuestaciónMiguelturra.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>598</wp:post_id>
+<wp:post_date>2021-03-04 09:28:21</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:28:21</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cuestacionmiguelturra</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>821</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/CuestaciónMiguelturra.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/CuestaciónMiguelturra.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>121690727_726545921539623_8654300896301161353_n</title>
+<link>https://amuma.org/importar-fotos/2021/03/121690727_726545921539623_8654300896301161353_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/121690727_726545921539623_8654300896301161353_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>601</wp:post_id>
+<wp:post_date>2021-03-04 09:31:53</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:31:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>121690727_726545921539623_8654300896301161353_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/121690727_726545921539623_8654300896301161353_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/121690727_726545921539623_8654300896301161353_n.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>BichosdeLuz2</title>
+<link>https://amuma.org/importar-fotos/2021/03/BichosdeLuz2.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/BichosdeLuz2.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>602</wp:post_id>
+<wp:post_date>2021-03-04 09:33:17</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:33:17</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>bichosdeluz2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/BichosdeLuz2.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/BichosdeLuz2.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>BichosdeLuz1</title>
+<link>https://amuma.org/importar-fotos/2021/03/BichosdeLuz1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/BichosdeLuz1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>603</wp:post_id>
+<wp:post_date>2021-03-04 09:33:18</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:33:18</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>bichosdeluz1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/BichosdeLuz1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/BichosdeLuz1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Alfombra3</title>
+<link>https://amuma.org/importar-fotos/2021/03/Alfombra3.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/Alfombra3.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>604</wp:post_id>
+<wp:post_date>2021-03-04 09:33:18</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:33:18</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>alfombra3</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/Alfombra3.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/Alfombra3.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Alfombra2</title>
+<link>https://amuma.org/importar-fotos/2021/03/Alfombra2.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/Alfombra2.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>605</wp:post_id>
+<wp:post_date>2021-03-04 09:33:19</wp:post_date>
+<wp:post_date_gmt>2021-03-04 09:33:19</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>alfombra2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/Alfombra2.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/Alfombra2.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>LecturaManifiestoTardeRosa</title>
+<link>https://amuma.org/importar-fotos/2021/03/LecturaManifiestoTardeRosa.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/LecturaManifiestoTardeRosa.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>686</wp:post_id>
+<wp:post_date>2021-03-09 07:06:13</wp:post_date>
+<wp:post_date_gmt>2021-03-09 07:06:13</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>lecturamanifiestotarderosa</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/LecturaManifiestoTardeRosa.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/LecturaManifiestoTardeRosa.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>IluminaciónEdificios1</title>
+<link>https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>687</wp:post_id>
+<wp:post_date>2021-03-09 07:07:33</wp:post_date>
+<wp:post_date_gmt>2021-03-09 07:07:33</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>iluminacionedificios1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/IluminaciónEdificios1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>IluminaciónEdificios2</title>
+<link>https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios2.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios2.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>688</wp:post_id>
+<wp:post_date>2021-03-09 07:07:34</wp:post_date>
+<wp:post_date_gmt>2021-03-09 07:07:34</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>iluminacionedificios2</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>802</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/03/IluminaciónEdificios2.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/03/IluminaciónEdificios2.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>141604712_793836344810580_7002144232868478707_o (1)</title>
+<link>https://amuma.org/importar-fotos/2021/02/141604712_793836344810580_7002144232868478707_o-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/02/141604712_793836344810580_7002144232868478707_o-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>381</wp:post_id>
+<wp:post_date>2021-02-18 10:05:18</wp:post_date>
+<wp:post_date_gmt>2021-02-18 10:05:18</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>141604712_793836344810580_7002144232868478707_o-1</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>333</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/02/141604712_793836344810580_7002144232868478707_o-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/02/141604712_793836344810580_7002144232868478707_o-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>146800547_801209587406589_5205403317155403967_n</title>
+<link>https://amuma.org/importar-fotos/2021/02/146800547_801209587406589_5205403317155403967_n.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/02/146800547_801209587406589_5205403317155403967_n.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>389</wp:post_id>
+<wp:post_date>2021-02-18 10:20:02</wp:post_date>
+<wp:post_date_gmt>2021-02-18 10:20:02</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>146800547_801209587406589_5205403317155403967_n</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>318</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/02/146800547_801209587406589_5205403317155403967_n.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/02/146800547_801209587406589_5205403317155403967_n.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>145352055_799626370898244_1289816809003258027_o</title>
+<link>https://amuma.org/importar-fotos/2021/02/145352055_799626370898244_1289816809003258027_o.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/02/145352055_799626370898244_1289816809003258027_o.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>398</wp:post_id>
+<wp:post_date>2021-02-18 10:31:11</wp:post_date>
+<wp:post_date_gmt>2021-02-18 10:31:11</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>145352055_799626370898244_1289816809003258027_o</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>326</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/02/145352055_799626370898244_1289816809003258027_o.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/02/145352055_799626370898244_1289816809003258027_o.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Mascarillas-300×225</title>
+<link>https://amuma.org/importar-fotos/2021/01/Mascarillas-300x225-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/01/Mascarillas-300x225-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>57</wp:post_id>
+<wp:post_date>2021-01-31 07:52:15</wp:post_date>
+<wp:post_date_gmt>2021-01-31 07:52:15</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>mascarillas-300x225</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>56</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/01/Mascarillas-300x225-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/01/Mascarillas-300x225-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>amuma_ER_9</title>
+<link>https://amuma.org/importar-fotos/2020/12/amuma_ER_9.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2020/12/amuma_ER_9.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>388</wp:post_id>
+<wp:post_date>2021-02-18 10:19:08</wp:post_date>
+<wp:post_date_gmt>2021-02-18 10:19:08</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>amuma_er_9</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>339</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2020/12/amuma_ER_9.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2020/12/amuma_ER_9.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>CARTEL-728×700</title>
+<link>https://amuma.org/importar-fotos/2021/01/CARTEL-728x700-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/01/CARTEL-728x700-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>39</wp:post_id>
+<wp:post_date>2021-01-30 07:24:19</wp:post_date>
+<wp:post_date_gmt>2021-01-30 07:24:19</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cartel-728x700</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>38</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/01/CARTEL-728x700-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/01/CARTEL-728x700-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>cartel-V-CARRERA-571×700</title>
+<link>https://amuma.org/importar-fotos/2021/01/cartel-V-CARRERA-571x700-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/01/cartel-V-CARRERA-571x700-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>46</wp:post_id>
+<wp:post_date>2021-01-30 07:33:37</wp:post_date>
+<wp:post_date_gmt>2021-01-30 07:33:37</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cartel-v-carrera-571x700</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>45</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/01/cartel-V-CARRERA-571x700-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/01/cartel-V-CARRERA-571x700-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>post-e1562922199364-700×700</title>
+<link>https://amuma.org/importar-fotos/2021/01/post-e1562922199364-700x700-1.jpg</link>
+<pubDate></pubDate>
+<dc:creator><![CDATA[amuma]]></dc:creator>
+<guid isPermaLink="false">https://amuma.org/importar-fotos/2021/01/post-e1562922199364-700x700-1.jpg</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>43</wp:post_id>
+<wp:post_date>2021-01-30 07:30:54</wp:post_date>
+<wp:post_date_gmt>2021-01-30 07:30:54</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>post-e1562922199364-700x700</wp:post_name>
+<wp:status>inherit</wp:status>
+<wp:post_parent>41</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>attachment</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url>https://amuma.org/importar-fotos/2021/01/post-e1562922199364-700x700-1.jpg</wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key><wp:meta_value><![CDATA[2021/01/post-e1562922199364-700x700-1.jpg]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>
