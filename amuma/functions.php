@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AMUMA_VERSION', '1.3.3' );
+define( 'AMUMA_VERSION', '1.3.4' );
 define( 'AMUMA_DIR', get_template_directory() );
 define( 'AMUMA_URI', get_template_directory_uri() );
 
@@ -321,3 +321,20 @@ function amuma_link( $url ) {
 	}
 	return $url;
 }
+
+/**
+ * Icono de la pestaña del navegador (favicon): si no se ha elegido uno en
+ * Personalizar → Identidad del sitio → Icono del sitio, se usa el logo de AMUMA.
+ */
+function amuma_default_site_icon() {
+	if ( has_site_icon() ) {
+		return;
+	}
+	$img = AMUMA_URI . '/assets/img/';
+	printf( '<link rel="icon" href="%s" sizes="32x32">' . "\n", esc_url( $img . 'icono-32.png' ) );
+	printf( '<link rel="icon" href="%s" sizes="192x192">' . "\n", esc_url( $img . 'icono-192.png' ) );
+	printf( '<link rel="apple-touch-icon" href="%s">' . "\n", esc_url( $img . 'icono-180.png' ) );
+}
+add_action( 'wp_head', 'amuma_default_site_icon', 2 );
+add_action( 'admin_head', 'amuma_default_site_icon', 2 );
+add_action( 'login_head', 'amuma_default_site_icon', 2 );
