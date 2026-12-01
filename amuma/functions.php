@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AMUMA_VERSION', '1.4.0' );
+define( 'AMUMA_VERSION', '1.4.1' );
 define( 'AMUMA_DIR', get_template_directory() );
 define( 'AMUMA_URI', get_template_directory_uri() );
 
@@ -18,6 +18,7 @@ require AMUMA_DIR . '/inc/divi-compat.php';
 require AMUMA_DIR . '/inc/forms.php';
 require AMUMA_DIR . '/inc/import-fix.php';
 require AMUMA_DIR . '/inc/quick-post.php';
+require AMUMA_DIR . '/inc/editor-notices.php';
 
 /**
  * Configuración del tema.
